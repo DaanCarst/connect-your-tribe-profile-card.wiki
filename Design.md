@@ -1,0 +1,1 @@
+Voor het design van mijn visite kaartje heb ik mijn oude gewoon weer gebruikt omdat ik niet echt tijd had om een heel nieuw kaartje te schetsen en die dan weer te coderen.
