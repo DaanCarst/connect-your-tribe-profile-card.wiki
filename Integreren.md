@@ -1,0 +1,1 @@
+Om het kaartje online te zetten kon ik geen github pages meer gebruiken omdat je niet meer lokaal werkt maar het nu server side doet, Dus heb ik Cyclic gebruikt om hem online te zetten. 
