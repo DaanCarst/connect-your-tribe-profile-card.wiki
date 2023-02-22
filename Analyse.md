@@ -1,0 +1,2 @@
+
+Met het begin van deze opdracht hebben wij een lezing gehad die ging over NodeJS en wat je hier dan weer mee zou kunnen doen. Na de lezing heb ik de readme en de instructions van de opdracht doorgelezen zodat ik wist wat de bedoeling was van de opdracht en kon beginnen. Ook ben ik in deze fase begonnen om informatie in de database te plaatsen op de whoisfdnd website zodat ik deze weer kan ophalen in mijn visite kaartje.
